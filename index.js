@@ -1,10 +1,10 @@
 // Calculadora base (Lab 9)
 console.log("=== Calculadora Iniciada ===");
 
-function exponente(base, exp) {
-  return Math.pow(base, exp);
+function raizCuadrada(n) {
+  if (n < 0) throw new Error("No se puede calcular raíz de negativos");
+  return Math.sqrt(n);
 }
 
 // Pruebas
-console.log("Exponente 2^3 =", exponente(2, 3)); // 8
-
+console.log("Raíz cuadrada de 16 =", raizCuadrada(16)); // 4
